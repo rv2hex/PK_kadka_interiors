@@ -70,7 +70,7 @@
       id: "modularKitchen",
       title: "Modular Kitchen",
       description: "Cabinetry, finish and countertop",
-      image: "assets/images/pic1.jpeg",
+      image: "assets/images/pic1.webp",
       icon: ["M3 5h18v14H3z", "M9 5v14", "M15 5v14", "M6 9h1", "M12 9h1", "M18 9h1"],
       fields: [
         choice(
@@ -104,7 +104,7 @@
       id: "wardrobeStorage",
       title: "Wardrobe & Storage",
       description: "Wardrobes measured by face area",
-      image: "assets/images/selectedwork/elegent_warddeobe.jpeg",
+      image: "assets/images/selectedwork/elegent_warddeobe.webp",
       icon: ["M5 3h14v18H5z", "M12 3v18", "M9 11h.01", "M15 11h.01"],
       fields: [
         measurement("height", "Height", "ft", "Measure the wardrobe height.", 20, { min: 1 }),
@@ -119,7 +119,7 @@
       id: "officeFurniture",
       title: "Office Furniture",
       description: "Custom quotation after a short brief",
-      image: "assets/images/officeimg/img10.jpeg",
+      image: "assets/images/officeimg/img10.webp",
       icon: ["M3 6h18v8H3z", "M6 14v6", "M18 14v6", "M8 10h8"],
       fields: [
         select("furnitureType", "Furniture type", ["Desk", "Workstation", "Conference table", "Reception counter", "Storage"], "Choose the primary furniture type."),
@@ -133,7 +133,7 @@
       id: "customFurniture",
       title: "Custom Furniture",
       description: "Custom quotation after a short brief",
-      image: "assets/images/selectedwork/modular_table.jpeg",
+      image: "assets/images/selectedwork/modular_table.webp",
       icon: ["M4 10h16v7H4z", "M6 17v3", "M18 17v3", "M7 10V7h10v3", "M10 7V5h4v2"],
       fields: [
         select("furnitureType", "Furniture type", ["Wardrobe", "Bed", "Table", "Cabinet", "Shelves", "Custom unit"], "Choose the closest furniture type."),
@@ -147,7 +147,7 @@
       id: "officeInteriors",
       title: "Office Interiors",
       description: "Area-based office planning range",
-      image: "assets/images/selectedwork/luxury_office_area.jpeg",
+      image: "assets/images/selectedwork/luxury_office_area.webp",
       icon: ["M4 21V4h16v17", "M8 8h2", "M14 8h2", "M8 12h2", "M14 12h2", "M10 21v-5h4v5"],
       fields: [
         measurement("area", "Project area", "sq ft", "Enter the total office area.", 1000000, { min: 50 }),
@@ -161,7 +161,7 @@
       id: "commercialInteriors",
       title: "Commercial Interiors",
       description: "Custom quotation after a site review",
-      image: "assets/images/selectedwork/girnar_chah.jpeg",
+      image: "assets/images/selectedwork/girnar_chah.webp",
       icon: ["M3 21V9l9-6 9 6v12", "M7 12h3v3H7z", "M14 12h3v3h-3z", "M10 21v-4h4v4"],
       fields: [
         measurement("area", "Project area", "sq ft", "Enter the total commercial area.", 1000000, { min: 50 }),
@@ -175,7 +175,7 @@
       id: "completeHome",
       title: "Complete Home Interiors",
       description: "A broad carpet-area planning range",
-      image: "assets/images/pic5.jpeg",
+      image: "assets/images/pic5.webp",
       icon: ["M3 11 12 4l9 7", "M5 10v10h14V10", "M9 20v-6h6v6"],
       fields: [
         measurement("area", "Carpet area", "sq ft", "Use carpet area, not built-up area.", 1000000, { min: 100 }),
@@ -190,7 +190,7 @@
       id: "templeWork",
       title: "Temple Work",
       description: "Custom quotation after the design brief",
-      image: "assets/images/selectedwork/temple_work.jpeg",
+      image: "assets/images/selectedwork/temple_work.webp",
       icon: ["M4 21h16", "M6 21V11h12v10", "M8 11a4 4 0 0 1 8 0", "M10 21v-5h4v5", "M12 3v2"],
       fields: [
         note("brief", "Describe the temple work", "Approximate size, material, carving, finish and where it will be installed.", true),
@@ -203,7 +203,7 @@
       id: "otherWork",
       title: "Other Interior Work",
       description: "Custom quotation after the brief",
-      image: "assets/images/memberwork/mem3.jpeg",
+      image: "assets/images/memberwork/mem3.webp",
       icon: ["M14 6 18 2l4 4-4 4", "M13 7 4 16l4 4 9-9", "M3 21l4-1-3-3-1 4", "M16 4l4 4"],
       fields: [
         note("workDescription", "Work description", "Briefly describe the work you need, including the room and site.", true),
