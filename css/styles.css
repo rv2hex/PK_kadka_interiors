@@ -1477,6 +1477,11 @@ body.menu-open .header__cta {
   transition: transform 0.45s var(--ease-out);
 }
 
+.work-card__media img.crop-up,
+.service-row__thumb img.crop-up {
+  object-position: 50% 30%;
+}
+
 .work-card__cat {
   display: flex;
   align-items: center;
@@ -1612,6 +1617,58 @@ body.menu-open .header__cta {
   margin-top: 1.35rem;
 }
 
+/* On-site photo pair: tall main shot with an inset of the team at work */
+.founder-craft {
+  position: relative;
+  margin-top: 0.5rem;
+}
+
+.founder-craft__main {
+  width: 88%;
+  margin-left: auto;
+}
+
+.founder-craft__main img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-media);
+}
+
+.founder-craft__inset {
+  position: absolute;
+  left: 0;
+  bottom: 2.4rem;
+  width: 46%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 5px solid var(--charcoal);
+  border-radius: var(--radius-media);
+  background: var(--charcoal);
+  box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.3);
+}
+
+.founder-craft__inset img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.founder-craft__caption {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted-on-dark);
+}
+
 /* --------------------------------------------------------------------------
    Home services index
    -------------------------------------------------------------------------- */
@@ -1652,9 +1709,9 @@ body.menu-open .header__cta {
 
 .service-row {
   display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  grid-template-columns: 1.5rem 4.5rem minmax(0, 1fr) auto;
   align-items: start;
-  gap: 0.9rem;
+  gap: 0.9rem 1rem;
   padding: 1.2rem 0.9rem 1.2rem 0.65rem;
   margin-inline: -0.65rem;
   border-radius: var(--radius-action);
@@ -1674,6 +1731,24 @@ body.menu-open .header__cta {
   font-variant-numeric: tabular-nums;
   color: var(--brown-ink);
   transition: color 180ms var(--ease-out);
+}
+
+.service-row__thumb {
+  display: block;
+  width: 4.5rem;
+  aspect-ratio: 1;
+  margin-top: 0.1rem;
+  overflow: hidden;
+  border-radius: var(--radius-media);
+  background: var(--ceiling);
+}
+
+.service-row__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease-out);
 }
 
 .service-row__body {
@@ -3197,6 +3272,7 @@ body.lightbox-open {
   .service-row:hover .service-row__num,
   .service-row:hover .service-row__desc { color: var(--cream-muted); }
   .service-row:hover .service-row__arrow { transform: translate(0.2rem, -0.2rem); }
+  .service-row:hover .service-row__thumb img { transform: scale(1.06); }
 
   .work-card:hover .work-card__media img { transform: scale(1.035); }
   .work-card:hover .work-card__arrow { transform: translate(0.2rem, -0.2rem); }
@@ -3362,6 +3438,20 @@ body.lightbox-open {
 }
 
 @media (min-width: 900px) {
+  .founder-feature__grid {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+    align-items: center;
+    gap: clamp(2.25rem, 4.5vw, 4.5rem);
+  }
+
+  .founder-feature__copy {
+    max-width: 36rem;
+  }
+
+  .founder-craft {
+    margin-top: 0;
+  }
+
   .home-work-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -3438,10 +3528,6 @@ body.lightbox-open {
 
   .header__cta {
     margin-left: 0.35rem;
-  }
-
-  .selected-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .home-hero {
@@ -3535,6 +3621,10 @@ body.lightbox-open {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .selected-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
 
   .process__steps {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -3626,6 +3716,21 @@ body.lightbox-open {
 }
 
 @media (max-width: 639.98px) {
+  .service-row {
+    grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+    gap: 0.75rem;
+    align-items: start;
+  }
+
+  .service-row__num {
+    display: none;
+  }
+
+  .service-row__thumb {
+    width: 3.25rem;
+    margin-top: 0.15rem;
+  }
+
   .wa-fab {
     position: fixed;
     right: 1rem;
